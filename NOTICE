@@ -1,0 +1,22 @@
+PAYTON SMYTH — LEGAL & THIRD-PARTY NOTICES
+Copyright (c) 2026 Payton Smyth (https://paytonsmyth.com)
+
+1. Software License (MS-RL) / Лицензия на программный код
+Software source code and generated agent templates in this repository are licensed under the Microsoft Reciprocal License (MS-RL). See LICENSE for the canonical English text and LICENSE.ru.md for the informational Russian translation.
+
+Исходный код программного обеспечения и шаблонов агента в данном репозитории распространяется по лицензии Microsoft Reciprocal License (MS-RL). Канонический английский текст приведён в файле LICENSE, информационный перевод на русский язык — в файле LICENSE.ru.md.
+
+2. Brand, Trademarks & Visual Assets Reservation / Товарные знаки и медиафайлы (MS-RL Section 3(B))
+In accordance with Section 3(B) ("No Trademark License") of the MS-RL, this license does NOT grant permission to use the "Payton Smyth" name, the "paytonsmyth.com" domain, the PS emblem/logos (assets/logo-ps.webp, assets/logo-192.png, assets/logo-512.png, assets/og-card.png, assets/og-card.svg), or the agent portrait image (assets/agent-smyth.webp) to endorse, promote, or rebrand derivative products, except for retaining required attribution and copyright notices unchanged per Section 3(D).
+
+В соответствии с разделом 3(B) («Отсутствие лицензии на товарные знаки») лицензия MS-RL НЕ предоставляет права на использование наименования «Payton Smyth», домена «paytonsmyth.com», логотипов PS (assets/logo-*.webp/png, assets/og-card.png/svg) и портрета агента (assets/agent-smyth.webp) для продвижения или брендирования сторонних продуктов, за исключением обязательного сохранения уведомлений об авторстве по разделу 3(D).
+
+3. Third-Party Datasets & Runtime Libraries / Сторонние данные и библиотеки
+- Natural Earth Map Data (https://www.naturalearthdata.com):
+  Vector country boundaries used to generate js/world-map-data.js are sourced from Natural Earth 50m data and are in the Public Domain.
+- world-atlas (https://github.com/topojson/world-atlas):
+  Copyright (c) 2013-2019 Michael Bostock. Licensed under the ISC License:
+  Permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby granted, provided that the above copyright notice and this permission notice appear in all copies. THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS.
+- Python HTTP Libraries used by generated paytonsmyth.py at runtime via standard import:
+  * requests — Apache License 2.0 (optional dependency; not bundled into source files).
+  * urllib.request — Python Software Foundation License Version 2 (Python standard library).
